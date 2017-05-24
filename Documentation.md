@@ -8,7 +8,7 @@
 
 
 
-**## 3. Insert the logo and voilá!**
+## **3. Insert the logo and voilá!**
 ![Site Identity on WP - Customizer](https://cldup.com/vSZqApL5Li.png)
 
- Your logo is already on your login page
+## **4. Your logo is already on your login page**
