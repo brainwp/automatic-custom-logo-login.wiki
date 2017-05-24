@@ -1,1 +1,1 @@
-Welcome to the automatic-custom-logo-login wiki!
+1. [Documentation](https://github.com/brasadesign/automatic-custom-logo-login/wiki/Documentation/)
